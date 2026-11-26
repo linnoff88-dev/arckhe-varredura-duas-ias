@@ -1,0 +1,117 @@
+{
+ "versao": "1.0.0",
+ "contagem": {
+  "alta_as_duas": 6,
+  "alta_uma": 0,
+  "fixa_alta": 1,
+  "total_ias": 6,
+  "total_fixa": 4
+ },
+ "repos": [
+  {
+   "repo": "loja-demo",
+   "nome": "loja-demo",
+   "arquivos": 2,
+   "cortado": false,
+   "fixa": [
+    {
+     "arquivo": "app.py",
+     "linha": 6,
+     "gravidade": "alta",
+     "problema": "chave/token escrito no código",
+     "trecho": "CHAVE_PAGAMENTO = \"sk_liv…\"  # falha plantada: segredo no código",
+     "fonte": "fixa"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 24,
+     "gravidade": "media",
+     "problema": "SQL montado com f-string/concatenação",
+     "trecho": "cur = banco().execute(f\"SELECT nome FROM produtos WHERE nome LIKE '%{termo}%'\")",
+     "fonte": "fixa"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 32,
+     "gravidade": "media",
+     "problema": "shell=True (risco de injeção de comando)",
+     "trecho": "saida = subprocess.run(f\"./gera-nota.sh {pedido}\", shell=True, capture_output=True, text=True)",
+     "fonte": "fixa"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 44,
+     "gravidade": "media",
+     "problema": "serviço ouvindo em todas as interfaces (0.0.0.0)",
+     "trecho": "app.run(host=\"0.0.0.0\", port=5000, debug=True)  # falha plantada: aberto para a rede, com debug",
+     "fonte": "fixa"
+    }
+   ],
+   "ias": [
+    {
+     "arquivo": "app.py",
+     "linha": 6,
+     "gravidade": "alta",
+     "problema": "A chave de pagamento está hardcoded com prefixo de produção e valor de demonstração.",
+     "como_corrigir": "Remova a constante do código e carregue a credencial real de um gerenciador de segredos.",
+     "fonte": "as duas",
+     "problema_claude": "Chave de pagamento live (sk_live_...) gravada no código-fonte e exposta no repositório.",
+     "confianca": "alta"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 24,
+     "gravidade": "alta",
+     "problema": "O parâmetro q é interpolado na consulta SQL e pode alterar a lógica da consulta.",
+     "como_corrigir": "Use um parâmetro vinculado no LIKE e inclua os curingas no valor passado ao SQLite.",
+     "fonte": "as duas",
+     "problema_claude": "SQL montado com f-string usando o parâmetro 'q' do usuário, o que permite SQL injection.",
+     "confianca": "alta"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 32,
+     "gravidade": "alta",
+     "problema": "O campo pedido é interpolado em um comando executado pelo shell, permitindo injeção de comandos.",
+     "como_corrigir": "Valide o identificador do pedido e passe-o como argumento separado ao script com shell=False.",
+     "fonte": "as duas",
+     "problema_claude": "subprocess.run com shell=True e o campo 'pedido' do usuário concatenado, o que permite injeção de comando.",
+     "confianca": "alta"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 40,
+     "gravidade": "alta",
+     "problema": "O parâmetro nome permite sair do diretório uploads e ler arquivos acessíveis ao processo.",
+     "como_corrigir": "Resolva o caminho real e só abra arquivos cujo caminho resolvido permaneça dentro do diretório uploads.",
+     "fonte": "as duas",
+     "problema_claude": "O caminho do arquivo é montado com o parâmetro 'nome' sem validação, o que permite path traversal (../../etc/passwd) e leitura de qualquer arquivo do servidor.",
+     "confianca": "alta"
+    },
+    {
+     "arquivo": "app.py",
+     "linha": 44,
+     "gravidade": "alta",
+     "problema": "O servidor de desenvolvimento escuta em todas as interfaces com o depurador interativo habilitado.",
+     "como_corrigir": "Desative o debug, restrinja o servidor de desenvolvimento à interface local e use um servidor WSGI para acesso pela rede.",
+     "fonte": "as duas",
+     "problema_claude": "A aplicação escuta em 0.0.0.0 com debug=True, expondo à rede o depurador interativo do Werkzeug, que permite execução remota de código.",
+     "confianca": "alta"
+    },
+    {
+     "arquivo": "painel.js",
+     "linha": 7,
+     "gravidade": "alta",
+     "problema": "O texto dos comentários é inserido como HTML, permitindo XSS no painel do lojista.",
+     "como_corrigir": "Crie cada elemento li com createElement, preencha-o com textContent e adicione-o à lista.",
+     "fonte": "as duas",
+     "problema_claude": "O texto do comentário do cliente é inserido via innerHTML sem escape, o que permite XSS armazenado no painel do lojista.",
+     "confianca": "alta"
+    }
+   ],
+   "erros": [],
+   "segundos_codex": 22.5,
+   "segundos_claude": 10.1
+  }
+ ]
+}

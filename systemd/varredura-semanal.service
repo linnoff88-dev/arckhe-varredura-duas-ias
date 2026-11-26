@@ -1,0 +1,11 @@
+[Unit]
+Description=Varredura de seguranca com duas IAs (so le)
+
+[Service]
+Type=oneshot
+# ajuste os caminhos: pasta do kit, raiz dos seus repositorios e saida
+WorkingDirectory=%h/varredura-duas-ias
+Environment=PATH=%h/.local/bin:%h/.npm-global/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/sh -c 'python3 varredura.py --raiz %h/projetos --dias 7 --saida %h/varredura/$(date +%%F)'
+TimeoutStartSec=3h
+MemoryMax=2G
