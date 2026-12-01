@@ -4,7 +4,7 @@ Kit público (linnoff88-dev/varredura-duas-ias, autor dos commits `linnoff88-dev
 
 - `varredura.py` SÓ LÊ: nunca acrescentar comando que corrige, faz commit, push ou instala. IAs só pela assinatura (`codex exec -s read-only`, `claude -p --safe-mode`); nenhuma API.
 - Antes de commitar: `python3 -m unittest discover testes` → OK.
-- **Nunca publicar saída real de repositório do Nei** (achados de segurança reais = mapa para atacar). Exemplo público sai só de `exemplos/gerar-demo.sh` (app de demonstração com falhas plantadas). Varreduras reais vão para `~/projetos/output/varredura-duas-ias/`.
+- **Nunca publicar saída real de repositório do Nei** (achados de segurança reais = mapa para atacar). Exemplo público sai só de `exemplos/gerar-demo.sh` (app de demonstração com falhas plantadas). Varreduras reais vão para `~/projetos/output/arckhe-varredura-duas-ias/`.
 - Relatório mascara segredo (`mascara()`); teste `test_nao_grava_segredo_inteiro` vigia.
 - Guia em `guia/` (PT) + `guia/en/` + `guia/es/`; README em 3 idiomas. Mudou o PT, retraduza os dois pelo `ARCKHÉ-traduz`.
 - Origem: Q&A de comunidade (23/11/2026) — sem citar fonte, autor ou aula.
