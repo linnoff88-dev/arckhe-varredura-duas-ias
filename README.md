@@ -6,7 +6,7 @@
 </div>
 
 
-[![Varredura com duas IAs](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)
+[![Varredura com duas IAs](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
