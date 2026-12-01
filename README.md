@@ -1,12 +1,6 @@
 # Varredura com duas IAs
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong> — O Futuro da Inteligência Artificial é Agora</p>
-</div>
-
-
-[![Varredura com duas IAs](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/index.html)
+[![Varredura com duas IAs](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -25,7 +19,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 Abra o Claude Code (ou o Codex) na sua pasta de trabalho e cole este pedido. A IA lê o kit, mostra o plano e só roda depois do seu sim.
 
 ```text
-Leia o kit "Dupla Revisão" em https://github.com/linnoff88-dev/varredura-duas-ias (o README explica tudo, inclusive a instalação).
+Leia o kit "Dupla Revisão" em https://github.com/linnoff88-dev/arckhe-varredura-duas-ias (o README explica tudo, inclusive a instalação).
 Depois me responda em português simples:
 1. Quais dos meus projetos mudaram nos últimos 7 dias e entrariam na revisão?
 2. Eu tenho o Codex e o Claude Code prontos para a revisão rodar?
@@ -40,7 +34,7 @@ Não mude nada no meu código. Mostre o plano e espere eu dizer sim. Depois de r
 ### Comece em três comandos
 
 ```bash
-git clone https://github.com/linnoff88-dev/varredura-duas-ias ~/varredura-duas-ias
+git clone https://github.com/linnoff88-dev/arckhe-varredura-duas-ias ~/varredura-duas-ias
 cd ~/varredura-duas-ias
 python3 varredura.py --raiz ~/projetos --dias 7 --saida ~/varredura/$(date +%F)
 ```
@@ -95,7 +89,7 @@ Modelos: `VARREDURA_CLAUDE_MODELO` (padrão `sonnet`) e `VARREDURA_CODEX_MODELO`
 
 ## O que ele não faz
 
-Não substitui um especialista quando o sistema guarda dado sensível ou dinheiro. Nesses casos, uma consulta de uma ou duas horas com alguém de segurança vale o preço. Também não olha dependências, a máquina nem o servidor. Para a máquina, veja o [corrija-antes](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/corrija-antes/guia/).
+Não substitui um especialista quando o sistema guarda dado sensível ou dinheiro. Nesses casos, uma consulta de uma ou duas horas com alguém de segurança vale o preço. Também não olha dependências, a máquina nem o servidor. Para a máquina, veja o [corrija-antes](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/).
 
 ## Requisitos
 
@@ -104,10 +98,3 @@ Python 3.9+, git, Codex CLI e Claude Code logados na assinatura. Testes sem IA: 
 ## Licença
 
 MIT.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong> — O Futuro da Inteligência Artificial é Agora</p>
-</div>

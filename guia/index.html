@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O código novo da semana abriu uma porta? Dupla Revisão — kit grátis</title>
@@ -10,35 +11,35 @@
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/es/">
 <meta property="og:title" content="Dupla Revisão — o código novo da semana abriu uma porta?">
 <meta property="og:description" content="Duas IAs de empresas diferentes conferem o código novo da semana, cada uma sem ver a outra. O que as duas acham sobe para o topo. Só lê, pela assinatura.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/assets/banner.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -60,7 +61,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -95,7 +96,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -129,10 +130,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -169,7 +170,7 @@
     <a class="sec opt" href="#prova">A prova</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/varredura-duas-ias" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-varredura-duas-ias" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -185,7 +186,7 @@
         <a class="btn ghost" href="#comecar">Como começar</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Dupla Revisão: o código novo da semana abriu uma porta?"></figure>
+    <figure><img src="../capa/capa.png" alt="Dupla Revisão: o código novo da semana abriu uma porta?"></figure>
   </div>
 </header>
 
@@ -193,7 +194,7 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em uma frase</span>
   <p><strong>A Dupla Revisão pega só o que mudou no seu código nos últimos dias</strong> e entrega para duas IAs de empresas diferentes, o Codex (da OpenAI) e o Claude (da Anthropic), cada uma sem ver a resposta da outra. O que <strong>as duas</strong> acharem no mesmo lugar vai para o topo do relatório, porque é quase certo que é problema. Antes delas, uma conferência simples procura erros conhecidos, como senha escrita no código. Serve para quem cria sites, apps e automações com IA e quer dormir tranquilo. É grátis, só lê, não muda nada e pode rodar sozinha toda semana.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Dupla Revisão: o problema, no seu dia, duas IAs, o que as duas acham, a prova, grátis no ARCKHÉ AI" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Dupla Revisão: o problema, no seu dia, duas IAs, o que as duas acham, a prova, grátis no ARCKHÉ AI" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="explicado"><div class="wrap">
@@ -245,7 +246,7 @@
     <div class="card"><h3>👥 3. Duas IAs, cada uma sozinha</h3><p>O mesmo trecho vai para o Codex e para o Claude ao mesmo tempo. Nenhuma vê a resposta da outra.</p></div>
     <div class="card"><h3>🤝 4. O que as duas acharam sobe</h3><p>Se as duas apontam o mesmo arquivo, perto da mesma linha, o item vai para o topo como <strong>confiança alta</strong>. O que só uma achou fica logo abaixo, para você olhar.</p></div>
   </div>
-  <div class="card" style="margin-top:16px"><h3>⚠️ O que a revisão não promete</h3><p>Não substitui um especialista quando o sistema guarda dinheiro ou dado sensível: nesses casos, uma ou duas horas com alguém de segurança valem o preço. Não olha o seu computador nem o servidor (para a máquina existe o <a href="https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/corrija-antes/guia/" target="_blank" rel="noopener">Corrija Antes</a>). E não corrige sozinha: aponta, e você decide.</p></div>
+  <div class="card" style="margin-top:16px"><h3>⚠️ O que a revisão não promete</h3><p>Não substitui um especialista quando o sistema guarda dinheiro ou dado sensível: nesses casos, uma ou duas horas com alguém de segurança valem o preço. Não olha o seu computador nem o servidor (para a máquina existe o <a href="https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/" target="_blank" rel="noopener">Corrija Antes</a>). E não corrige sozinha: aponta, e você decide.</p></div>
 </div></section>
 
 <section id="comecar"><div class="wrap">
@@ -258,7 +259,7 @@
     <div class="card"><h3>3. Diga sim e leia o relatório</h3><p>Ela roda a revisão, explica cada item em português simples e pergunta se você quer que ela rode toda semana.</p></div>
   </div>
   <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o kit "Dupla Revisão" em https://github.com/linnoff88-dev/varredura-duas-ias (o README explica tudo, inclusive a instalação).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o kit "Dupla Revisão" em https://github.com/linnoff88-dev/arckhe-varredura-duas-ias (o README explica tudo, inclusive a instalação).
 Depois me responda em português simples:
 1. Quais dos meus projetos mudaram nos últimos 7 dias e entrariam na revisão?
 2. Eu tenho o Codex e o Claude Code prontos para a revisão rodar?
@@ -266,7 +267,7 @@ Depois me responda em português simples:
 Não mude nada no meu código. Mostre o plano e espere eu dizer sim. Depois de rodar, me explique os itens do relatório do mais grave para o menos grave.</pre>
     <button class="btn" id="copiarPedido" style="margin-top:10px">Copiar o pedido</button>
   </div>
-  <div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere rodar à mão?</h3><p>Os comandos, as opções e o agendamento semanal estão no README do GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/varredura-duas-ias#instalação-técnica" target="_blank" rel="noopener">Ver a instalação técnica</a></p></div>
+  <div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere rodar à mão?</h3><p>Os comandos, as opções e o agendamento semanal estão no README do GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-varredura-duas-ias#instalação-técnica" target="_blank" rel="noopener">Ver a instalação técnica</a></p></div>
 </div></section>
 
 <section id="prova"><div class="wrap">
@@ -310,7 +311,7 @@ Não mude nada no meu código. Mostre o plano e espere eu dizer sim. Depois de r
   <div class="wrap">
     <div class="pill">Codex</div><div class="pill">Claude Code</div><div class="pill">Python 3</div><div class="pill">git</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Dupla Revisão · grátis no ARCKHÉ AI, direto na internet ·
-      <a href="https://github.com/linnoff88-dev/varredura-duas-ias">linnoff88-dev/varredura-duas-ias</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-varredura-duas-ias">linnoff88-dev/varredura-duas-ias</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

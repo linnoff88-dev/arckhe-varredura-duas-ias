@@ -1,6 +1,6 @@
 # Análisis con dos IAs
 
-[![Análisis con dos IAs](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/es/)
+[![Análisis con dos IAs](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -19,7 +19,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 Abre Claude Code (o Codex) en tu carpeta de trabajo y pega esta solicitud. La IA lee el kit, muestra el plan y solo lo ejecuta cuando le des el visto bueno.
 
 ```text
-Lee el kit "Doble Revisión" en https://github.com/linnoff88-dev/varredura-duas-ias (el README explica todo, incluida la instalación).
+Lee el kit "Doble Revisión" en https://github.com/linnoff88-dev/arckhe-varredura-duas-ias (el README explica todo, incluida la instalación).
 Después respóndeme en español sencillo:
 1. ¿Cuáles de mis proyectos cambiaron en los últimos 7 días y entrarían en la revisión?
 2. ¿Tengo Codex y Claude Code listos para ejecutar la revisión?
@@ -34,7 +34,7 @@ No cambies nada de mi código. Muéstrame el plan y espera a que te diga que sí
 ### Empieza con tres comandos
 
 ```bash
-git clone https://github.com/linnoff88-dev/varredura-duas-ias ~/varredura-duas-ias
+git clone https://github.com/linnoff88-dev/arckhe-varredura-duas-ias ~/varredura-duas-ias
 cd ~/varredura-duas-ias
 python3 varredura.py --raiz ~/projetos --dias 7 --saida ~/varredura/$(date +%F)
 ```
@@ -89,7 +89,7 @@ Modelos: `VARREDURA_CLAUDE_MODELO` (predeterminado `sonnet`) y `VARREDURA_CODEX_
 
 ## Lo que no hace
 
-No sustituye a un especialista cuando el sistema guarda datos sensibles o dinero. En esos casos, una consulta de una o dos horas con alguien de seguridad vale la pena. Tampoco revisa dependencias, la máquina ni el servidor. Para la máquina, consulta [corrija-antes](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/corrija-antes/guia/).
+No sustituye a un especialista cuando el sistema guarda datos sensibles o dinero. En esos casos, una consulta de una o dos horas con alguien de seguridad vale la pena. Tampoco revisa dependencias, la máquina ni el servidor. Para la máquina, consulta [corrija-antes](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/).
 
 ## Requisitos
 

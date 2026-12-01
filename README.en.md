@@ -1,6 +1,6 @@
 # Scan with Two AIs
 
-[![Scan with Two AIs](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)
+[![Scan with Two AIs](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -19,7 +19,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 Open Claude Code (or Codex) in your working folder and paste this request. The AI reads the kit, shows you the plan, and runs it only after you say yes.
 
 ```text
-Read the "Double Review" kit at https://github.com/linnoff88-dev/varredura-duas-ias (the README explains everything, including installation).
+Read the "Double Review" kit at https://github.com/linnoff88-dev/arckhe-varredura-duas-ias (the README explains everything, including installation).
 Then answer me in simple English:
 1. Which of my projects changed in the last 7 days and would be included in the review?
 2. Do I have Codex and Claude Code ready to run the review?
@@ -34,7 +34,7 @@ Don’t change any of my code. Show me the plan and wait for me to say yes. Afte
 ### Get started in three commands
 
 ```bash
-git clone https://github.com/linnoff88-dev/varredura-duas-ias ~/varredura-duas-ias
+git clone https://github.com/linnoff88-dev/arckhe-varredura-duas-ias ~/varredura-duas-ias
 cd ~/varredura-duas-ias
 python3 varredura.py --raiz ~/projetos --dias 7 --saida ~/varredura/$(date +%F)
 ```
@@ -90,7 +90,7 @@ Models: `VARREDURA_CLAUDE_MODELO` (default `sonnet`) and `VARREDURA_CODEX_MODELO
 
 ## What it doesn’t do
 
-It doesn’t replace a specialist when the system stores sensitive data or money. In those cases, a one- or two-hour consultation with a security expert is worth the cost. It also doesn’t inspect dependencies, your computer, or the server. For your computer, see [fix-first](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/corrija-antes/guia/).
+It doesn’t replace a specialist when the system stores sensitive data or money. In those cases, a one- or two-hour consultation with a security expert is worth the cost. It also doesn’t inspect dependencies, your computer, or the server. For your computer, see [fix-first](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/).
 
 ## Requirements
 
