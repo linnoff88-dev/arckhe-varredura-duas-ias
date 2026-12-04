@@ -1,6 +1,6 @@
 # Scan with Two AIs
 
-[![Scan with Two AIs](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)
+[![Scan with Two AIs](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

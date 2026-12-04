@@ -1,6 +1,6 @@
 # Análisis con dos IAs
 
-[![Análisis con dos IAs](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/es/)
+[![Análisis con dos IAs](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/)](https://linnoff88-dev.github.io/arckhe-varredura-duas-ias/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
